@@ -1,0 +1,31 @@
+{
+ "version": 1,
+ "speakers": [
+  [
+   "Kunt",
+   "s-kunt"
+  ],
+  [
+   "Roy",
+   "s-roy"
+  ],
+  [
+   "Unknown",
+   "s-unknown"
+  ]
+ ],
+ "shards": [
+  {
+   "key": "1986",
+   "file": "1986.json",
+   "episodes": 3,
+   "items": 2838
+  },
+  {
+   "key": "1985",
+   "file": "1985.json",
+   "episodes": 9,
+   "items": 9203
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chrisophogus.github.io/acceptable-transcripts/sitemap.xml
