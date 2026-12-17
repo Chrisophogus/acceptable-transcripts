@@ -60,11 +60,14 @@
     return match ? parseFloat(match[1]) : null;
   }
 
+  // A whole-second link such as #t94 names the paragraph whose id is t94, which can
+  // start a fraction later (94.25). Other times land in the paragraph playing then.
   function goTo(seconds, play) {
-    var index = indexAt(seconds);
-    if (index < 0) index = 0;
+    var anchored = seconds === Math.floor(seconds) ? document.getElementById("t" + seconds) : null;
+    var index = anchored ? segments.indexOf(anchored) : indexAt(seconds);
+    if (index < 0) index = Math.max(0, indexAt(seconds));
     mark(index, true);
-    seek(index >= 0 && Math.floor(starts[index]) === Math.floor(seconds) ? starts[index] : seconds, play);
+    seek(anchored && segments[index] === anchored ? starts[index] : seconds, play);
   }
 
   transcript.addEventListener("click", function (event) {
